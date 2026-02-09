@@ -1,9 +1,11 @@
+import founderImage from '../assets/WhatsApp Image 2026-02-06 at 16.57.52.jpeg'
+
 const team = [
   {
     name: 'Sathi-Shaikh',
     role: 'Founder & CEO',
     bio: 'Former engineer with 2+ years of experience. Passionate about democratizing tech education.',
-    image: 'SC',
+    image: founderImage,
     color: 'from-indigo-500 to-purple-500',
     social: {
       twitter: '#',
@@ -15,7 +17,7 @@ const team = [
     name: 'Rahul',
     role: 'CTO',
     bio: 'Full-stack architect who has built scalable systems for Fortune 500 companies.',
-    image: 'MJ',
+    image: 'https://randomuser.me/api/portraits/men/32.jpg',
     color: 'from-purple-500 to-pink-500',
     social: {
       twitter: '#',
@@ -27,7 +29,7 @@ const team = [
     name: 'Saniya',
     role: 'Head of Education',
     bio: 'EdTech specialist with a PhD in Computer Science Education from MIT.',
-    image: 'ER',
+    image: 'https://randomuser.me/api/portraits/women/44.jpg',
     color: 'from-pink-500 to-rose-500',
     social: {
       twitter: '#',
@@ -39,7 +41,7 @@ const team = [
     name: 'Sreeja',
     role: 'Lead Instructor',
     bio: 'Senior developer and educator who has trained 10,000+ students worldwide.',
-    image: 'DK',
+    image: 'https://randomuser.me/api/portraits/women/68.jpg',
     color: 'from-cyan-500 to-blue-500',
     social: {
       twitter: '#',
@@ -51,7 +53,7 @@ const team = [
     name: 'Priya Patel',
     role: 'Community Lead',
     bio: 'Community builder who grew our Discord server from 100 to 50,000+ members.',
-    image: 'PP',
+    image: 'https://randomuser.me/api/portraits/women/65.jpg',
     color: 'from-emerald-500 to-teal-500',
     social: {
       twitter: '#',
@@ -63,7 +65,7 @@ const team = [
     name: 'Virat',
     role: 'Product Manager',
     bio: 'Product strategist focused on creating delightful learning experiences.',
-    image: 'AT',
+    image: 'https://randomuser.me/api/portraits/men/75.jpg',
     color: 'from-amber-500 to-orange-500',
     social: {
       twitter: '#',
@@ -103,8 +105,12 @@ const Team = () => {
             >
               <div className="flex flex-col items-center text-center">
                 {/* Avatar */}
-                <div className={`w-28 h-28 rounded-full bg-gradient-to-br ${member.color} flex items-center justify-center mb-5 shadow-lg`}>
-                  <span className="text-3xl font-bold text-white">{member.image}</span>
+                <div className={`w-28 h-28 rounded-full bg-gradient-to-br ${member.color} p-1 mb-5 shadow-lg`}>
+                  <img
+                    src={member.image}
+                    alt={member.name}
+                    className="w-full h-full rounded-full object-cover"
+                  />
                 </div>
 
                 {/* Info */}
