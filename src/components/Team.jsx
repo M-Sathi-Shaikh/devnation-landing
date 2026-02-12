@@ -50,7 +50,7 @@ const team = [
     },
   },
   {
-    name: 'Priya Patel',
+    name: 'sriya',
     role: 'Community Lead',
     bio: 'Community builder who grew our Discord server from 100 to 50,000+ members.',
     image: 'https://randomuser.me/api/portraits/women/65.jpg',
